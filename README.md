@@ -33,7 +33,7 @@ Okul idarecileri kayıtlı öğrenci sayısı, salon kapasitesi, tanımlı şube
 Her salon için sütun ve sıra bazlı kroki çizilir. Tekli veya çiftli sıra tanımlanabilir, toplam kapasite otomatik hesaplanır.
 
 ### Oturma Planı Editörü
-<img src="docs/images/seating-editor.png" alt="Oturma Planı Editörü" width="90%">
+<img src="docs/images/seating.png" alt="Oturma Planı Editörü" width="90%">
 
 Dağıtım sonrası öğrenciler sürükle-bırak ile taşınabilir. Solda açıkta kalan öğrenciler, sağda salon yerleşimi görünür.
 
