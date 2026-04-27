@@ -22,15 +22,25 @@ Kelebek360, okulların sınav süreçlerini uçtan uca dijitalleştiren, Multi-T
 
 <div align="center">
 
-### Yönetim Paneli
-<img src="docs/images/dashboard.png" alt="Kelebek360 Dashboard" width="90%">
+### Ana Sayfa
+<img src="docs/images/home.png" alt="Ana Sayfa" width="90%">
 
-Okul idarecileri tüm istatistiklerini tek bir ekrandan anlık olarak takip edebilir.
+Okul idarecileri kayıtlı öğrenci sayısı, salon kapasitesi, tanımlı şube ve toplam sınav bilgilerini tek ekrandan takip edebilir.
+
+### Salon Kroki Editörü
+<img src="docs/images/salon.png" alt="Salon Kroki Editörü" width="70%">
+
+Her salon için sütun ve sıra bazlı kroki çizilir. Tekli veya çiftli sıra tanımlanabilir, toplam kapasite otomatik hesaplanır.
 
 ### Oturma Planı Editörü
 <img src="docs/images/seating-editor.png" alt="Oturma Planı Editörü" width="90%">
 
-Sürükle-bırak ile öğrenci taşıma, kural ihlali tespiti ve otomatik dağıtım. Kırmızı ile işaretlenen koltuklar komşuluk kuralını ihlal eden öğrencileri gösterir.
+Dağıtım sonrası öğrenciler sürükle-bırak ile taşınabilir. Solda açıkta kalan öğrenciler, sağda salon yerleşimi görünür.
+
+### Sınav Kağıdı Ayarları
+<img src="docs/images/sınav.png" alt="Sınav Kağıdı Ayarları" width="40%">
+
+Sınav kağıtlarının başlığına basılacak okul adı, eğitim öğretim yılı, dönem ve sınav sırası buradan ayarlanır.
 
 </div>
 
