@@ -1,0 +1,11 @@
+# Her seyi engelle
+*
+**/
+
+# Sadece bunlara izin ver
+!.gitignore
+!README.md
+!LICENSE
+!docs/
+!docs/images/
+!docs/images/**
